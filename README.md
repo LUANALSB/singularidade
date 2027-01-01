@@ -1,6 +1,6 @@
 # Singularidade
 
-<p align="center"><img src="icone.webp" alt="Ícone da Singularidade" width="220"></p>
+<p align="center"><img src="banner.webp" alt="Singularidade" width="100%"></p>
 
 Skill de autoaperfeiçoamento recursivo controlado (*Human-in-the-Loop*) para agentes compatíveis com o padrão Agent Skills.
 
@@ -11,6 +11,7 @@ singularidade/
 ├── SKILL.md
 ├── CHANGELOG.md
 ├── README.md
+├── banner.webp
 ├── icone.webp
 ├── propostas.json
 ├── scripts/
