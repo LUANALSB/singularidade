@@ -1,6 +1,6 @@
 # Singularidade
 
-<p align="center"><img src="banner.webp?v=2" alt="Singularidade" width="100%"></p>
+<p align="center"><img src="banner.webp?v=3" alt="Singularidade" width="900"></p>
 
 Skill de autoaperfeiçoamento recursivo controlado (*Human-in-the-Loop*) para agentes compatíveis com o padrão Agent Skills.
 
